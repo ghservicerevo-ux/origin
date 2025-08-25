@@ -2,7 +2,7 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\x64\Release\mod_auth_openidc.dll</FullPath>
+      <FullPath>C:\mod_auth_openidc-master\x64\Release\mod_auth_openidc.dll</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />
